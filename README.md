@@ -57,7 +57,7 @@ Then open `index.html` in a browser. There is nothing to install or build.
 
 ## Deployment
 
-Every push to `main` deploys to GitHub Pages through `.github/workflows/deploy.yml`. It can also be triggered by hand from **Actions → Deploy to GitHub Pages → Run workflow**.
+Every push to `master` deploys to GitHub Pages through `.github/workflows/deploy.yml`. It can also be triggered by hand from **Actions → Deploy to GitHub Pages → Run workflow**.
 
 ## Ideas for next steps
 
